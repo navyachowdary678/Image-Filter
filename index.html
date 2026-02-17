@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Modern Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Modern Image Gallery</h1>
+    <p>Filters • Search • Clean UI</p>
+</header>
+
+<!-- Search -->
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search images..." onkeyup="searchImages()">
+</div>
+
+<!-- Filter Buttons -->
+<div class="filters">
+    <button class="btn active" onclick="filterGallery('all')">All</button>
+    <button class="btn" onclick="filterGallery('nature')">Nature</button>
+    <button class="btn" onclick="filterGallery('travel')">Travel</button>
+    <button class="btn" onclick="filterGallery('portrait')">Portrait</button>
+    <button class="btn" onclick="filterGallery('food')">Food</button>
+    <button class="btn" onclick="filterGallery('art')">Art</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+
+    <!-- Nature -->
+    <div class="item nature"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Forest"></div>
+    
+
+    <!-- Travel -->
+    <div class="item travel"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="City Travel"></div>
+    <div class="item travel"><img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef" alt="Beach Travel"></div>
+
+    <!-- Portrait -->
+    <div class="item portrait"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" alt="Girl Portrait"></div>
+    <div class="item portrait"><img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde" alt="Man Portrait"></div>
+
+    <!-- Food -->
+    <div class="item food"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Food Dish"></div>
+    
+
+    <!-- Art -->
+    <div class="item art"><img src="https://images.unsplash.com/photo-1517697471339-4aa32003c11a" alt="Art Painting"></div>
+    
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
